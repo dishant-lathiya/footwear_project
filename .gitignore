@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+.venv/
+env/
+bin/
+lib/
+share/
+Include/
+Scripts/
+pyvenv.cfg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Databases
+*.db
+*.sqlite
+
+# OS generated files
+.DS_Store
+Thumbs.db
